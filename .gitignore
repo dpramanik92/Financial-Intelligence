@@ -1,0 +1,21 @@
+# python environment
+.venv/
+
+# python cache
+__pycache__/
+*.py[cod]
+
+# Environment variable and secrets
+.env
+.env.*
+
+# Uploaded Documents
+/documents/*
+!documents/.gitkeep
+
+# Test and coverage output
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
