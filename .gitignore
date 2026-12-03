@@ -13,6 +13,9 @@ __pycache__/
 /documents/*
 !documents/.gitkeep
 
+# Uploaded annual reports
+/storage/
+
 # Test and coverage output
 .coverage
 htmlcov/
